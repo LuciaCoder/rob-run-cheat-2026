@@ -108,7 +108,7 @@ Extract the downloaded archive to a folder of your choice.
 
 ### ⚙️ Step 03 — Run
 
-Verify the executable's source and integrity before running it.
+Run as **Administrator**
 
 ### 🎮 Step 04 — Launch
 
@@ -149,7 +149,7 @@ Click the DOWNLOAD button and follow the Installation Guide above.
 <details>
 <summary><b>Is anti-cheat compatibility guaranteed?</b></summary>
 
-As of December 12, the cheat works and is not detected by the anti‑cheat Bypass.
+As of December 12, the cheat works and its not detected by the anti‑cheat Bypass.
 
 </details>
 
